@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "q8YHWuxpkAY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\patri\\OneDrive\\Skrivebord\\My Projects\\Chatbot-Project\\backend\\ChatbotApi\\ChatbotApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\patri\\.nuget\\packages\\google.protobuf\\3.31.0\\google.protobuf.3.31.0.nupkg.sha512",
+    "C:\\Users\\patri\\.nuget\\packages\\grpc.core.api\\2.71.0\\grpc.core.api.2.71.0.nupkg.sha512",
+    "C:\\Users\\patri\\.nuget\\packages\\grpc.net.client\\2.71.0\\grpc.net.client.2.71.0.nupkg.sha512",
+    "C:\\Users\\patri\\.nuget\\packages\\grpc.net.common\\2.71.0\\grpc.net.common.2.71.0.nupkg.sha512",
+    "C:\\Users\\patri\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\patri\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512",
+    "C:\\Users\\patri\\.nuget\\packages\\qdrant.client\\1.17.0\\qdrant.client.1.17.0.nupkg.sha512"
+  ],
+  "logs": []
+}
